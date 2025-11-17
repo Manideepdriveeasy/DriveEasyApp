@@ -1,0 +1,14 @@
+{
+  "name": "driveeasy-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend API for DriveEasy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

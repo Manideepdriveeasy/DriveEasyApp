@@ -1,4 +1,43 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# DriveEasy React Native App
+
+This is a **DriveEasy** React Native application built with React Native CLI, featuring authentication, navigation, and a clean folder structure.
+
+## Project Structure
+
+```
+DriveEasyAppCLI/
+  android/
+  ios/
+  src/
+    api/
+      index.js              # API configuration and endpoints
+    screens/
+      LoginScreen.js        # User login screen
+      RegisterScreen.js     # User registration screen  
+      HomeScreen.js         # Main dashboard screen
+    navigation/
+      AppNavigator.js       # Navigation configuration
+    context/
+      AuthContext.js        # Authentication context and state management
+```
+
+## Features
+
+- **Authentication System**: Complete login/register flow with JWT token management
+- **Secure Storage**: Uses AsyncStorage for persistent user data
+- **Navigation**: React Navigation v6 with stack navigation
+- **API Integration**: Axios for HTTP requests with interceptors
+- **Context Management**: React Context for global state management
+- **Modern UI**: Clean, responsive design with React Native components
+
+## Dependencies
+
+- `axios` - HTTP client for API requests
+- `@react-native-async-storage/async-storage` - Local storage solution
+- `@react-navigation/native` - Navigation library
+- `@react-navigation/native-stack` - Stack navigator
+- `react-native-screens` - Native screen management
+- `react-native-safe-area-context` - Safe area handling
 
 # Getting Started
 
